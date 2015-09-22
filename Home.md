@@ -1,1 +1,1 @@
-Welcome to the TreeViz wiki!
+Welcome to the ChemTree wiki!
