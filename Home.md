@@ -5,4 +5,14 @@ ChemTree is an interactive bioinformatics tool designed to explore chemical spac
 The overview of ChemTree:
 [[images/all.jpg]]
 
-Please check pages on the left for more information.
+ChemTree has the following functions:
+1. Dragging and zooming
+  1. Users can zoom by the middle mouse buttom.
+  2. If you drag white space, the whole tree will move with your mouse. If you drag one single node, only the node will move.
+2. Map a property of the node to a physical property
+  1. Circle size
+  2. Circle stroke color
+3. Search by ligand ID
+4. Adjust the tree layout by tunning the slide bar of "Radius of Display"
+
+Please check pages on the right for more information.
