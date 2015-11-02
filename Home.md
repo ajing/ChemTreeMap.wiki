@@ -6,6 +6,7 @@ The overview of ChemTree:
 [[images/all.jpg]]
 
 ChemTree has the following functions:
+
 1. Dragging and zooming
   1. Users can zoom by the middle mouse buttom.
   2. If you drag white space, the whole tree will move with your mouse. If you drag one single node, only the node will move.
