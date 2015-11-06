@@ -15,5 +15,6 @@ ChemTree has the following functions:
   2. Circle stroke color
 3. Search by ligand ID
 4. Adjust the tree layout by tunning the slide bar of "Radius of Display"
+5. Collapsible layout (Users can click internal node to collapse the subbranch).
 
 Please check pages on the right for more information.
