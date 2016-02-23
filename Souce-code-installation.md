@@ -1,6 +1,6 @@
 We have tested the following instruction on Ubuntu 14.04
 
-Here is the list of dependency and installation guide.
+Here is the list of dependencies and installation guide.
 
 ## RDKit
 Please follow the instruction on RDKit page <http://www.rdkit.org/docs/Install.html>.
