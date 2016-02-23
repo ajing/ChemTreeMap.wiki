@@ -16,7 +16,7 @@ GTS can be built from source. It depends on glib, which can be install in Ubuntu
     $ sudo apt-get install libglib2.0-dev
 
 ### Install Graphviz
-This link <> shows how to install GraphViz from source, this is the easy way to enable sfdp.
+This link <http://www.graphviz.org/doc/build.html> shows how to install GraphViz from source, this is the easy way to enable sfdp.
 
 ## Install ChemTree
     $ git clone https://github.com/ajing/ChemTree.git
