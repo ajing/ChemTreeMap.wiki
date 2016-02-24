@@ -7,7 +7,7 @@ The full ChemTreeMap installation needs RDKit, ETE2, and GraphViz.
 ## RDKit
 RDKit is an Open source toolkit for cheminformatics.
 
-A number of installation recipes are presented on RDKit installation page <http://www.rdkit.org/docs/Install.html>.
+A number of installation recipes are presented on RDKit [installation page](http://www.rdkit.org/docs/Install.html).
 
 For Ubuntu system, RDKit is available via the Ubuntu repositories. To install:
 
@@ -16,7 +16,7 @@ For Ubuntu system, RDKit is available via the Ubuntu repositories. To install:
 ## ETE2
 The ETE2 toolkits are Python library that assists in the analysis, manipulation and visualization of (phylogenetic) trees.
 
-A number of ways to install ETE2 are shown here <http://etetoolkit.org/download/>.
+A number of ways to install ETE2 are shown [here](http://etetoolkit.org/download/).
 
 The pypi way <https://pypi.python.org/pypi/ete2> is:
 
@@ -45,10 +45,12 @@ This link <http://www.graphviz.org/doc/build.html> shows how to install GraphViz
 
 # Install ChemTreeMap
 With all dependencies installed, ChemTreeMap application can be built from the source code located on github.
+
     $ git clone https://github.com/ajing/ChemTreeMap.git
     $ cd ChemTreeMap/backend
     $ python setup.py install
 
 After installation, examples can be run by:
+
     $ cd treebuild/examples
     $ python examples.py
