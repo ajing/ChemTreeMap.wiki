@@ -43,6 +43,12 @@ After GTS installed, the configuration program of GraphViz will recognize GTS, a
 ### Install Graphviz
 This link <http://www.graphviz.org/doc/build.html> shows how to install GraphViz from the source code.
 
+On linux system:
+
+	./configure
+	make
+	make install
+
 # Install ChemTreeMap
 With all dependencies installed, ChemTreeMap application can be built from the source code located on github.
 
